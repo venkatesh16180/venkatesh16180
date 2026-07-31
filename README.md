@@ -1,7 +1,6 @@
 # Hi, I'm Venkatesh 👋
 
 **MS Information Sciences (Machine Learning) | University of Arizona**
-**F-1 OPT — Authorized to Work in the US**
 
 ---
 
@@ -60,14 +59,6 @@ drive real business impact.
 **Exploring the Benefits of Support Vector Machines for Stock Prediction**
 *International Journal of Creative Research Thoughts (IJCRT)*
 ISSN: 2320-2882 | Impact Factor: 7.97 | UGC Approved | May 2023
-
----
-
-## 📊 GitHub Stats
-
-![Venkatesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=venkatesh16180&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=venkatesh16180&layout=compact&theme=default&hide_border=true)
 
 ---
 
